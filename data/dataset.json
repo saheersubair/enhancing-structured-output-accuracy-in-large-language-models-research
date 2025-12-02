@@ -1,0 +1,929 @@
+[
+    {
+        "elements": [
+            "name",
+            "age",
+            "city"
+        ],
+        "text": "My name is Ravi Fernando, I am 28 years old, and I currently reside in Colombo.",
+        "output": {
+            "name": "Ravi Fernando",
+            "age": 28,
+            "city": "Colombo"
+        }
+    },
+    {
+        "elements": [
+            "productName",
+            "price",
+            "currency",
+            "inStock"
+        ],
+        "text": "The 'Ceylon Sapphire Pendant' is priced at 15000 LKR and is available for purchase.",
+        "output": {
+            "productName": "Ceylon Sapphire Pendant",
+            "price": 15000,
+            "currency": "LKR",
+            "inStock": true
+        }
+    },
+    {
+        "elements": [
+            "eventTitle",
+            "date",
+            "location",
+            "organizer"
+        ],
+        "text": "We are organizing the 'Sri Lanka Tech Meetup' on 2025-07-10 at the 'Dialog Auditorium'. The main contact is 'TechLK Org'.",
+        "output": {
+            "eventTitle": "Sri Lanka Tech Meetup",
+            "date": "2025-07-10",
+            "location": "Dialog Auditorium",
+            "organizer": "TechLK Org"
+        }
+    },
+    {
+        "elements": [
+            "book",
+            "author",
+            "genre",
+            "publicationYear"
+        ],
+        "text": "'The Village by the Sea' by Anita Desai, a fiction novel, was published in 1982.",
+        "output": {
+            "book": "The Village by the Sea",
+            "author": "Anita Desai",
+            "genre": "fiction",
+            "publicationYear": 1982
+        }
+    },
+    {
+        "elements": [
+            "user",
+            "email",
+            "preferences"
+        ],
+        "text": "User 'nalaka_88' with email nalaka@example.lk wants dark theme and email notifications disabled.",
+        "output": {
+            "user": "nalaka_88",
+            "email": "nalaka@example.lk",
+            "preferences": {
+                "theme": "dark",
+                "notifications": {
+                    "email": false,
+                    "sms": null
+                }
+            }
+        }
+    },
+    {
+        "elements": [
+            "orderID",
+            "items",
+            "totalAmount",
+            "customerNotes"
+        ],
+        "text": "Order #ORD9876 includes a 'Rice Cooker' and 'Blender'. The total is 8500 LKR. Customer requests gift wrapping.",
+        "output": {
+            "orderID": "ORD9876",
+            "items": [
+                {
+                    "name": "Rice Cooker",
+                    "quantity": 1
+                },
+                {
+                    "name": "Blender",
+                    "quantity": 1
+                }
+            ],
+            "totalAmount": 8500,
+            "customerNotes": "Customer requests gift wrapping."
+        }
+    },
+    {
+        "elements": [
+            "flightNumber",
+            "departure",
+            "arrival",
+            "stops"
+        ],
+        "text": "Flight UL405 departs from CMB at 08:00 and arrives at MLE by 09:30. This is a non-stop flight.",
+        "output": {
+            "flightNumber": "UL405",
+            "departure": {
+                "airport": "CMB",
+                "time": "08:00"
+            },
+            "arrival": {
+                "airport": "MLE",
+                "time": "09:30"
+            },
+            "stops": 0
+        }
+    },
+    {
+        "elements": [
+            "recipeName",
+            "ingredients",
+            "prepTimeMinutes"
+        ],
+        "text": "To make 'Pol Sambol', you'll need grated coconut, red chili flakes, onion, and lime. Prep time is about 10 minutes.",
+        "output": {
+            "recipeName": "Pol Sambol",
+            "ingredients": [
+                "grated coconut",
+                "red chili flakes",
+                "onion",
+                "lime"
+            ],
+            "prepTimeMinutes": 10
+        }
+    },
+    {
+        "elements": [
+            "sensorID",
+            "temperatureCelsius",
+            "humidityPercent",
+            "isActive"
+        ],
+        "text": "Sensor TRH-002 reports a temperature of 26.5 C and humidity of 78%. It is active.",
+        "output": {
+            "sensorID": "TRH-002",
+            "temperatureCelsius": 26.5,
+            "humidityPercent": 78,
+            "isActive": true
+        }
+    },
+    {
+        "elements": [
+            "meetingID",
+            "topic",
+            "participants",
+            "scheduledTime"
+        ],
+        "text": "Meeting M005 about 'Q3 Roadmap'. Participants: Anura, Bimalka, Chamari. Scheduled for 3 PM today.",
+        "output": {
+            "meetingID": "M005",
+            "topic": "Q3 Roadmap",
+            "participants": [
+                "Anura",
+                "Bimalka",
+                "Chamari"
+            ],
+            "scheduledTime": "3 PM today"
+        }
+    },
+    {
+        "elements": [
+            "employeeId",
+            "department",
+            "manager",
+            "projects"
+        ],
+        "text": "Employee E1024, from Engineering, reports to Mr. Silva. Currently assigned to Project Phoenix and Project Gamma.",
+        "output": {
+            "employeeId": "E1024",
+            "department": "Engineering",
+            "manager": "Mr. Silva",
+            "projects": [
+                "Project Phoenix",
+                "Project Gamma"
+            ]
+        }
+    },
+    {
+        "elements": [
+            "restaurantName",
+            "cuisineType",
+            "rating",
+            "deliveryAvailable"
+        ],
+        "text": "'Ministry of Crab' serves seafood, has a rating of 4.8 stars, and offers delivery.",
+        "output": {
+            "restaurantName": "Ministry of Crab",
+            "cuisineType": "Seafood",
+            "rating": 4.8,
+            "deliveryAvailable": true
+        }
+    },
+    {
+        "elements": [
+            "vehicleModel",
+            "year",
+            "color",
+            "licensePlate"
+        ],
+        "text": "A red Toyota Aqua, manufactured in 2019. The license plate is WP CAB-1234.",
+        "output": {
+            "vehicleModel": "Toyota Aqua",
+            "year": 2019,
+            "color": "red",
+            "licensePlate": "WP CAB-1234"
+        }
+    },
+    {
+        "elements": [
+            "softwareName",
+            "version",
+            "licenseType",
+            "vendor"
+        ],
+        "text": "We are using 'CodeGen Pro', version 3.2.1, under an enterprise license from 'DevTools Inc.'.",
+        "output": {
+            "softwareName": "CodeGen Pro",
+            "version": "3.2.1",
+            "licenseType": "enterprise",
+            "vendor": "DevTools Inc."
+        }
+    },
+    {
+        "elements": [
+            "locationName",
+            "coordinates",
+            "description"
+        ],
+        "text": "Sigiriya Rock Fortress, located at 7.9571° N, 80.7600° E, is an ancient rock fortress.",
+        "output": {
+            "locationName": "Sigiriya Rock Fortress",
+            "coordinates": {
+                "latitude": 7.9571,
+                "longitude": 80.7600
+            },
+            "description": "An ancient rock fortress."
+        }
+    },
+    {
+        "elements": [
+            "patientId",
+            "diagnosis",
+            "prescribedMedication",
+            "followUpDate"
+        ],
+        "text": "Patient P789 was diagnosed with mild flu. Prescribed Paracetamol. Follow up on 2025-06-01.",
+        "output": {
+            "patientId": "P789",
+            "diagnosis": "mild flu",
+            "prescribedMedication": [
+                {
+                    "name": "Paracetamol",
+                    "dosage": "500mg as needed"
+                }
+            ],
+            "followUpDate": "2025-06-01"
+        }
+    },
+    {
+        "elements": [
+            "className",
+            "teacherName",
+            "students",
+            "roomNumber"
+        ],
+        "text": "Grade 10 Mathematics is taught by Mrs. Perera in room C1. There are 32 students.",
+        "output": {
+            "className": "Grade 10 Mathematics",
+            "teacherName": "Mrs. Perera",
+            "students": 32,
+            "roomNumber": "C1"
+        }
+    },
+    {
+        "elements": [
+            "companyName",
+            "stockSymbol",
+            "currentPrice",
+            "marketCap"
+        ],
+        "text": "JKH Holdings PLC (JKH.CM) is trading at 180.50 LKR. Market capitalization is approximately 300 Billion LKR.",
+        "output": {
+            "companyName": "JKH Holdings PLC",
+            "stockSymbol": "JKH.CM",
+            "currentPrice": 180.50,
+            "marketCap": "300 Billion LKR"
+        }
+    },
+    {
+        "elements": [
+            "documentId",
+            "title",
+            "author",
+            "lastModified"
+        ],
+        "text": "Document D007, titled 'Research Proposal', authored by Dr. Alwis, was last modified on 2025-05-15.",
+        "output": {
+            "documentId": "D007",
+            "title": "Research Proposal",
+            "author": "Dr. Alwis",
+            "lastModified": "2025-05-15"
+        }
+    },
+    {
+        "elements": [
+            "serviceRequestID",
+            "issueType",
+            "status",
+            "assignedTechnician"
+        ],
+        "text": "Service request SR0123 is for a 'Network Outage'. Current status is 'In Progress'. Assigned to Kumar.",
+        "output": {
+            "serviceRequestID": "SR0123",
+            "issueType": "Network Outage",
+            "status": "In Progress",
+            "assignedTechnician": "Kumar"
+        }
+    },
+    {
+        "elements": [
+            "hotelName",
+            "bookingReference",
+            "guestName",
+            "roomType",
+            "numberOfNights"
+        ],
+        "text": "The Kingsbury Hotel booking ref: HKG778 for Mr. Silva, Deluxe Queen room for 3 nights.",
+        "output": {
+            "hotelName": "The Kingsbury Hotel",
+            "bookingReference": "HKG778",
+            "guestName": "Mr. Silva",
+            "roomType": "Deluxe Queen",
+            "numberOfNights": 3
+        }
+    },
+    {
+        "elements": [
+            "projectName",
+            "projectManager",
+            "deadline",
+            "budget",
+            "teamMembers"
+        ],
+        "text": "Project 'AlphaWave' is managed by Sunita. Deadline is 2025-12-31 with a budget of 2 Million LKR. Team: Rohan, Anjali, Kevin.",
+        "output": {
+            "projectName": "AlphaWave",
+            "projectManager": "Sunita",
+            "deadline": "2025-12-31",
+            "budget": {
+                "amount": 2000000,
+                "currency": "LKR"
+            },
+            "teamMembers": [
+                "Rohan",
+                "Anjali",
+                "Kevin"
+            ]
+        }
+    },
+    {
+        "elements": [
+            "courseCode",
+            "courseTitle",
+            "instructor",
+            "credits",
+            "department"
+        ],
+        "text": "CS305 - Advanced Databases, taught by Prof. Dias. This is a 3 credit course in the Computer Science department.",
+        "output": {
+            "courseCode": "CS305",
+            "courseTitle": "Advanced Databases",
+            "instructor": "Prof. Dias",
+            "credits": 3,
+            "department": "Computer Science"
+        }
+    },
+    {
+        "elements": [
+            "weatherLocation",
+            "temperature",
+            "condition",
+            "windSpeed",
+            "humidity"
+        ],
+        "text": "Weather in Nuwara Eliya: 15°C, mostly cloudy. Wind at 10 km/h. Humidity is 85%.",
+        "output": {
+            "weatherLocation": "Nuwara Eliya",
+            "temperature": {
+                "value": 15,
+                "unit": "°C"
+            },
+            "condition": "mostly cloudy",
+            "windSpeed": "10 km/h",
+            "humidity": "85%"
+        }
+    },
+    {
+        "elements": [
+            "newsHeadline",
+            "source",
+            "publicationDate",
+            "category",
+            "keywords"
+        ],
+        "text": "Headline: 'Central Bank Announces New Policy' from DailyMirror, published on May 19, 2025. Category: Finance. Keywords: economy, policy, interest rates.",
+        "output": {
+            "newsHeadline": "Central Bank Announces New Policy",
+            "source": "DailyMirror",
+            "publicationDate": "2025-05-19",
+            "category": "Finance",
+            "keywords": [
+                "economy",
+                "policy",
+                "interest rates"
+            ]
+        }
+    },
+    {
+        "elements": [
+            "route_number",
+            "start_location",
+            "end_location",
+            "departure_time",
+            "frequency"
+        ],
+        "text": "Route 177 Kaduwela to Kollupitiya bus departs at 07:30 AM on weekdays, running every 15 minutes during peak hours.",
+        "output": {
+            "route_number": "177",
+            "start_location": "Kaduwela",
+            "end_location": "Kollupitiya",
+            "departure_time": "07:30 AM",
+            "frequency": "every 15 minutes during peak hours"
+        }
+    },
+    {
+        "elements": [
+            "tracking_id",
+            "current_status",
+            "estimated_delivery_date",
+            "items_summary"
+        ],
+        "text": "Your package with ID DPX00567LK is 'Out for Delivery' and expected by 2025-05-21. Contains: Books.",
+        "output": {
+            "tracking_id": "DPX00567LK",
+            "current_status": "Out for Delivery",
+            "estimated_delivery_date": "2025-05-21",
+            "items_summary": "Books"
+        }
+    },
+    {
+        "elements": [
+            "notice_type",
+            "affected_areas",
+            "date_time_range",
+            "reason"
+        ],
+        "text": "Water supply interruption notice: Areas including Nugegoda and Kohuwala will experience a water cut from 9 AM to 5 PM on May 22, 2025, due to urgent repairs.",
+        "output": {
+            "notice_type": "Water Supply Interruption",
+            "affected_areas": [
+                "Nugegoda",
+                "Kohuwala"
+            ],
+            "date_time_range": {
+                "date": "2025-05-22",
+                "start_time": "09:00 AM",
+                "end_time": "05:00 PM"
+            },
+            "reason": "urgent repairs"
+        }
+    },
+    {
+        "elements": [
+            "crop_name",
+            "variety",
+            "sowing_season",
+            "expected_yield_per_acre_kg"
+        ],
+        "text": "Farmers are planting 'Bg-352' paddy variety during this Yala season. Expected yield is around 2500 kg per acre.",
+        "output": {
+            "crop_name": "Paddy",
+            "variety": "Bg-352",
+            "sowing_season": "Yala",
+            "expected_yield_per_acre_kg": 2500
+        }
+    },
+    {
+        "elements": [
+            "market_name",
+            "date",
+            "items_prices"
+        ],
+        "text": "At Dambulla Economic Centre on 2025-05-20: Carrots LKR 150/kg, Beans LKR 200/kg, Tomatoes LKR 100/kg.",
+        "output": {
+            "market_name": "Dambulla Economic Centre",
+            "date": "2025-05-20",
+            "items_prices": [
+                {
+                    "item": "Carrots",
+                    "price_lkr_per_kg": 150
+                },
+                {
+                    "item": "Beans",
+                    "price_lkr_per_kg": 200
+                },
+                {
+                    "item": "Tomatoes",
+                    "price_lkr_per_kg": 100
+                }
+            ]
+        }
+    },
+    {
+        "elements": [
+            "package_name",
+            "duration_days",
+            "destinations_included",
+            "price_lkr",
+            "inclusions"
+        ],
+        "text": "'Wild Sri Lanka Safari' is a 5-day tour covering Yala, Udawalawe, and Bundala. Price is LKR 75,000 including jeep, guide, and park entrance.",
+        "output": {
+            "package_name": "Wild Sri Lanka Safari",
+            "duration_days": 5,
+            "destinations_included": [
+                "Yala",
+                "Udawalawe",
+                "Bundala"
+            ],
+            "price_lkr": 75000,
+            "inclusions": [
+                "jeep",
+                "guide",
+                "park entrance"
+            ]
+        }
+    },
+    {
+        "elements": [
+            "student_id",
+            "course_code",
+            "course_name",
+            "semester",
+            "academic_year",
+            "registered_on"
+        ],
+        "text": "Student S/15/123 registered for ELTU2013 - English Language Skills, for Semester 1 of 2025/2026 academic year on 2025-05-18.",
+        "output": {
+            "student_id": "S/15/123",
+            "course_code": "ELTU2013",
+            "course_name": "English Language Skills",
+            "semester": 1,
+            "academic_year": "2025/2026",
+            "registered_on": "2025-05-18"
+        }
+    },
+    {
+        "elements": [
+            "show_name",
+            "venue",
+            "date",
+            "time",
+            "seat_number",
+            "ticket_price_lkr"
+        ],
+        "text": "One ticket for 'Rukada Natya' at Lionel Wendt Art Centre, May 25th, 2025, 7:00 PM. Seat: Balcony A-5. Price: LKR 2000.",
+        "output": {
+            "show_name": "Rukada Natya",
+            "venue": "Lionel Wendt Art Centre",
+            "date": "2025-05-25",
+            "time": "07:00 PM",
+            "seat_number": "Balcony A-5",
+            "ticket_price_lkr": 2000
+        }
+    },
+    {
+        "elements": [
+            "class_name",
+            "instructor_name",
+            "day_of_week",
+            "time_slot",
+            "location_gym"
+        ],
+        "text": "Yoga class with Ms. Anisha, every Wednesday from 6 PM to 7 PM at 'BodyFit Gym' in Colombo 7.",
+        "output": {
+            "class_name": "Yoga",
+            "instructor_name": "Ms. Anisha",
+            "day_of_week": "Wednesday",
+            "time_slot": "6:00 PM - 7:00 PM",
+            "location_gym": "BodyFit Gym, Colombo 7"
+        }
+    },
+    {
+        "elements": [
+            "patient_name",
+            "doctor_name",
+            "hospital_name",
+            "appointment_date",
+            "appointment_time",
+            "reason_for_visit"
+        ],
+        "text": "Appointment for Nimali Perera with Dr. Jayasuriya at Asiri Hospital, on June 3rd, 2025 at 10:30 AM for a regular check-up.",
+        "output": {
+            "patient_name": "Nimali Perera",
+            "doctor_name": "Dr. Jayasuriya",
+            "hospital_name": "Asiri Hospital",
+            "appointment_date": "2025-06-03",
+            "appointment_time": "10:30 AM",
+            "reason_for_visit": "regular check-up"
+        }
+    },
+    {
+        "elements": [
+            "item_for_sale",
+            "condition",
+            "price_lkr",
+            "contact_person",
+            "location_city"
+        ],
+        "text": "Used Bajaj Pulsar 150 motorbike for sale, good condition. LKR 350,000. Contact Roshan in Kandy.",
+        "output": {
+            "item_for_sale": "Bajaj Pulsar 150 motorbike",
+            "condition": "good",
+            "price_lkr": 350000,
+            "contact_person": "Roshan",
+            "location_city": "Kandy"
+        }
+    },
+    {
+        "elements": [
+            "job_title",
+            "company_name",
+            "location_job",
+            "experience_required_years",
+            "key_skills"
+        ],
+        "text": "Vacancy for Software Engineer at Virtusa, Colombo. Requires 2+ years experience in Java and Spring.",
+        "output": {
+            "job_title": "Software Engineer",
+            "company_name": "Virtusa",
+            "location_job": "Colombo",
+            "experience_required_years": 2,
+            "key_skills": [
+                "Java",
+                "Spring"
+            ]
+        }
+    },
+    {
+        "elements": [
+            "feedback_id",
+            "customer_name",
+            "product_service_name",
+            "rating_scale_1_5",
+            "comments_text",
+            "feedback_date"
+        ],
+        "text": "Feedback #FDBK078 from Ayesha on 'Mobile Banking App'. Rating: 4/5. Comments: 'Easy to use, but sometimes slow.' Date: 2025-05-19.",
+        "output": {
+            "feedback_id": "FDBK078",
+            "customer_name": "Ayesha",
+            "product_service_name": "Mobile Banking App",
+            "rating_scale_1_5": 4,
+            "comments_text": "Easy to use, but sometimes slow.",
+            "feedback_date": "2025-05-19"
+        }
+    },
+    {
+        "elements": [
+            "book_title_loaned",
+            "member_id",
+            "loan_date",
+            "due_date",
+            "library_branch"
+        ],
+        "text": "'Madol Doova' loaned to member M0567 on 2025-05-10, due back on 2025-05-24 at Colombo Public Library, Main Branch.",
+        "output": {
+            "book_title_loaned": "Madol Doova",
+            "member_id": "M0567",
+            "loan_date": "2025-05-10",
+            "due_date": "2025-05-24",
+            "library_branch": "Colombo Public Library, Main Branch"
+        }
+    },
+    {
+        "elements": [
+            "authors_list",
+            "title_paper",
+            "journal_conference_name",
+            "publication_year_cite",
+            "volume_issue_pages"
+        ],
+        "text": "Perera, A., Silva, B. (2020). 'AI in Sri Lankan Agriculture'. Journal of Tropical Agricultural Research, Vol 32(1), pp 45-58.",
+        "output": {
+            "authors_list": [
+                "Perera, A.",
+                "Silva, B."
+            ],
+            "title_paper": "AI in Sri Lankan Agriculture",
+            "journal_conference_name": "Journal of Tropical Agricultural Research",
+            "publication_year_cite": 2020,
+            "volume_issue_pages": {
+                "volume": 32,
+                "issue": 1,
+                "pages": "45-58"
+            }
+        }
+    },
+    {
+        "elements": [
+            "city_forecast",
+            "forecast_days"
+        ],
+        "text": "Colombo weather: May 21 - Showers, 30C. May 22 - Sunny, 31C. May 23 - Cloudy, 29C.",
+        "output": {
+            "city_forecast": "Colombo",
+            "forecast_days": [
+                {
+                    "date_str": "May 21",
+                    "condition": "Showers",
+                    "temp_celsius": 30
+                },
+                {
+                    "date_str": "May 22",
+                    "condition": "Sunny",
+                    "temp_celsius": 31
+                },
+                {
+                    "date_str": "May 23",
+                    "condition": "Cloudy",
+                    "temp_celsius": 29
+                }
+            ]
+        }
+    },
+    {
+        "elements": [
+            "alert_id",
+            "timestamp_iso",
+            "severity_level",
+            "service_affected",
+            "description_alert"
+        ],
+        "text": "ALERT-0012 | 2025-05-20T01:15:00Z | CRITICAL | Payment Gateway | Service unresponsive, immediate attention required.",
+        "output": {
+            "alert_id": "ALERT-0012",
+            "timestamp_iso": "2025-05-20T01:15:00Z",
+            "severity_level": "CRITICAL",
+            "service_affected": "Payment Gateway",
+            "description_alert": "Service unresponsive, immediate attention required."
+        }
+    },
+    {
+        "elements": [
+            "property_type",
+            "location_address",
+            "bedrooms_count",
+            "bathrooms_count",
+            "price_lkr_listing",
+            "contact_agent"
+        ],
+        "text": "House for rent in Dehiwala, 3 bedrooms, 2 bathrooms. LKR 80,000 per month. Call 071-xxxxxxx.",
+        "output": {
+            "property_type": "House",
+            "location_address": "Dehiwala",
+            "bedrooms_count": 3,
+            "bathrooms_count": 2,
+            "price_lkr_listing": 80000,
+            "contact_agent": "071-xxxxxxx"
+        }
+    },
+    {
+        "elements": [
+            "recipe_title",
+            "main_ingredients",
+            "preparation_steps"
+        ],
+        "text": "Recipe: Kiribath. Main items: Rice, Coconut Milk, Salt. Steps: 1. Cook rice with extra water. 2. Add coconut milk and salt. 3. Cook until milk is absorbed. 4. Cut into diamond shapes.",
+        "output": {
+            "recipe_title": "Kiribath",
+            "main_ingredients": [
+                {
+                    "item": "Rice",
+                    "quantity": "1 cup"
+                },
+                {
+                    "item": "Coconut Milk",
+                    "quantity": "2 cups"
+                },
+                {
+                    "item": "Salt",
+                    "quantity": "to taste"
+                }
+            ],
+            "preparation_steps": [
+                "Cook rice with extra water.",
+                "Add coconut milk and salt.",
+                "Cook until milk is absorbed.",
+                "Cut into diamond shapes."
+            ]
+        }
+    },
+    {
+        "elements": [
+            "power_outage_schedule_id",
+            "region_affected",
+            "date_power_cut",
+            "start_time_cut",
+            "end_time_cut",
+            "reason_code"
+        ],
+        "text": "Ref PO-MT-0523: Scheduled power interruption for Moratuwa area on 2025-05-23 from 10:00 AM to 02:00 PM. Reason: Maintenance (Code M-04).",
+        "output": {
+            "power_outage_schedule_id": "PO-MT-0523",
+            "region_affected": "Moratuwa",
+            "date_power_cut": "2025-05-23",
+            "start_time_cut": "10:00 AM",
+            "end_time_cut": "02:00 PM",
+            "reason_code": "M-04"
+        }
+    },
+    {
+        "elements": [
+            "subject_name",
+            "exam_code",
+            "date_exam",
+            "time_exam",
+            "duration_hours_exam",
+            "hall_number"
+        ],
+        "text": "Advanced Level Chemistry (CHEM301) exam will be held on August 12, 2025, from 9:00 AM for 3 hours in Hall B2.",
+        "output": {
+            "subject_name": "Advanced Level Chemistry",
+            "exam_code": "CHEM301",
+            "date_exam": "2025-08-12",
+            "time_exam": "09:00 AM",
+            "duration_hours_exam": 3,
+            "hall_number": "B2"
+        }
+    },
+    {
+        "elements": [
+            "employee_name",
+            "leave_type",
+            "start_date_leave",
+            "end_date_leave",
+            "reason_leave",
+            "approver_name_nullable"
+        ],
+        "text": "Kamal Dias requests annual leave from 2025-06-02 to 2025-06-05 for personal reasons. Awaiting approval from manager.",
+        "output": {
+            "employee_name": "Kamal Dias",
+            "leave_type": "annual",
+            "start_date_leave": "2025-06-02",
+            "end_date_leave": "2025-06-05",
+            "reason_leave": "personal reasons",
+            "approver_name_nullable": null
+        }
+    },
+    {
+        "elements": [
+            "speaker_name",
+            "affiliation_speaker",
+            "talk_title",
+            "session_time_slot",
+            "day_conference"
+        ],
+        "text": "Dr. Aruni Jayawardena from University of Colombo will present 'Blockchain Innovations' at 11:00 AM - 11:45 AM on Day 2 of the FinTech Summit.",
+        "output": {
+            "speaker_name": "Dr. Aruni Jayawardena",
+            "affiliation_speaker": "University of Colombo",
+            "talk_title": "Blockchain Innovations",
+            "session_time_slot": "11:00 AM - 11:45 AM",
+            "day_conference": "Day 2"
+        }
+    },
+    {
+        "elements": [
+            "item_name_menu",
+            "category_menu",
+            "price_lkr_menu",
+            "description_menu",
+            "is_vegetarian_bool"
+        ],
+        "text": "Menu item: 'Vegetable Kottu Roti' under Mains. Price LKR 750. A popular Sri Lankan street food dish, made with shredded roti, vegetables, and spices. It is vegetarian.",
+        "output": {
+            "item_name_menu": "Vegetable Kottu Roti",
+            "category_menu": "Mains",
+            "price_lkr_menu": 750,
+            "description_menu": "A popular Sri Lankan street food dish, made with shredded roti, vegetables, and spices.",
+            "is_vegetarian_bool": true
+        }
+    },
+    {
+        "elements": [
+            "platform",
+            "username_profile",
+            "full_name_profile",
+            "bio_text",
+            "followers_count",
+            "following_count"
+        ],
+        "text": "Instagram profile @travelsrilanka by 'Explore SL'. Bio: Discover the wonders of Sri Lanka. 15.2k followers, 300 following.",
+        "output": {
+            "platform": "Instagram",
+            "username_profile": "@travelsrilanka",
+            "full_name_profile": "Explore SL",
+            "bio_text": "Discover the wonders of Sri Lanka.",
+            "followers_count": "15.2k",
+            "following_count": 300
+        }
+    }
+]
